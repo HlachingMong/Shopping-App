@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "721136558002",
+    "project_id": "shoppingapp1-9138e",
+    "storage_bucket": "shoppingapp1-9138e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721136558002:android:59fe42cd6c39d71d2b4eab",
+        "android_client_info": {
+          "package_name": "com.example.shoppingapp1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeHj6F4sdWkLgMO2uvs8n0KdxGX4kMk50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
